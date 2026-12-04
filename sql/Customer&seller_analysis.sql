@@ -10,7 +10,7 @@
 
 --1. What are the top 10 states with most customers?
 
-select customer_state, count(customer_unique_id) as number_customers
+select customer_state, count(DISTINCT customer_unique_id) as number_customers
 from olist_customers
 group by customer_state
 order by number_customers DESC
@@ -19,7 +19,7 @@ limit 10;
 --2. What are the top 10 cities with most customers?
 
 
-select customer_city, count(customer_unique_id) as number_customers
+select customer_city, count(DISTINCT customer_unique_id) as number_customers
 from olist_customers
 group by customer_city
 order by number_customers DESC
@@ -28,8 +28,8 @@ limit 10;
 --3. Find what top 10 cities come under what states?
 
 with topcities_cust AS
-(SELECT customer_state, customer_city, count(customer_unique_id) as number_customers,
-row_number() over (ORDER BY count(customer_unique_id) desc) as row_num
+(SELECT customer_state, customer_city, count(DISTINCT customer_unique_id) as number_customers,
+row_number() over (ORDER BY count(DISTINCT customer_unique_id) desc) as row_num
 from olist_customers
 group by customer_city,customer_state
 )
