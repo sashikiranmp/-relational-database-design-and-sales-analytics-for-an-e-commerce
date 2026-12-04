@@ -2,8 +2,8 @@
 1. What are the top 10 states with most customers?
 2. What are the top 10 cities with most customers?
 3. Find what top 10 cities come under what states?
-4. What are the top 10 cities with most selles?
-5. What are the top 10 states with most selles?
+4. What are the top 10 cities with most sellers?
+5. What are the top 10 states with most sellers?
 6. Find what top 10 cities come under what states?
 7. Is there any relation between the geography of customers and sellers?
 */
@@ -40,7 +40,7 @@ ORDER BY customer_state, number_customers desc;
 
 --oberseravtaion SP has 4 out of the top 10 cities with most customers
 
---4. What are the top 10 cities with most selles?
+--4. What are the top 10 cities with most sellers?
 
 select seller_city, count(seller_id) as number_sellers
 from olist_seller
@@ -48,7 +48,7 @@ group by seller_city
 order by number_sellers DESC
 limit 10;
 
---5. What are the top 10 states with most selles?
+--5. What are the top 10 states with most sellers?
 
 select seller_state, count(seller_id) as number_sellers
 from olist_seller
