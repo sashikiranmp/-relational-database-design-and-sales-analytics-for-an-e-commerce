@@ -134,19 +134,17 @@ All scripts can also be run in the pgAdmin Query Tool.
 - Some ZIP prefixes in customers and sellers have no match in geolocation, and some product categories have no English translation. These are documented in the cleaning log rather than dropped.
 
 ## Analysis and Key Findings
-
 Based on the SQL queries and data analysis, we identified the following key findings:
-Customer distribution: São Paulo had the highest number of customers, followed by Rio de Janeiro and Minas Gerais at the state level.
-
-Seller distribution: São Paulo also had the highest concentration of sellers, accounting for approximately 60% of all sellers in the dataset.
-
-Payment approval: The average time between order placement and payment approval was approximately 10 hours and 17 minutes.
-
-Delivery performance: The average delivery time was approximately 12.5 days. However, some orders took considerably longer, highlighting opportunities to improve delivery operations.
-
-Product pricing: Computers were the most expensive product category, with an average price of R$1,098.34.
-
-Product demand: Everyday products, particularly household goods, were among the most frequently purchased product categories.
+- Customer distribution: São Paulo had the highest number of customers, followed by Rio de Janeiro and Minas Gerais at the state level.
+- Seller distribution: São Paulo accounted for approximately 60% of all sellers in the dataset.
+- Payment approval: The average time between order placement and payment approval was approximately 10 hours and 17 minutes.
+- Delivery performance: Customers received their orders in approximately 12.56 days on average.
+- Customer satisfaction: Orders delivered within seven days received an average review score of 4.42, while orders taking more than 30 days received an average score of 2.25.
+- Product pricing: Computers were the most expensive product category, with an average price of R$1,098.34 per item.
+- Product demand: Bed, bath and table was the most frequently ordered product category, with 11,115 order items.
+- Payment preferences: Credit cards were the most commonly used payment method, accounting for approximately 73.92% of payment records.
+- Sales trends: Monthly recorded payments reached their highest value in November 2017, at approximately R$1.19 million.
+- Order trends: The number of orders increased from 45,101 in 2017 to 54,011 in 2018, although the dataset covers incomplete calendar years.
 
 ## Conclusion
 
