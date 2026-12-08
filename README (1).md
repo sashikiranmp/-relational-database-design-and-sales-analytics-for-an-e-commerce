@@ -17,7 +17,7 @@ The goal is to apply CIS 556 concepts end to end: ER modeling, ER-to-relational 
 | Rishi Priya Nanimoina|
 ## Dataset
 
-**Source:** [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licensed CC BY-NC-SA 4.0.
+**Source:** [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 The dataset contains 99,441 anonymized orders placed between 2016 and 2018, split into nine CSV files.
 
