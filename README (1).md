@@ -126,10 +126,15 @@ All scripts can also be run in the pgAdmin Query Tool.
 
 Based on the SQL queries and data analysis, we identified the following key findings:
 Customer distribution: São Paulo had the highest number of customers, followed by Rio de Janeiro and Minas Gerais at the state level.
+
 Seller distribution: São Paulo also had the highest concentration of sellers, accounting for approximately 60% of all sellers in the dataset.
+
 Payment approval: The average time between order placement and payment approval was approximately 10 hours and 17 minutes.
+
 Delivery performance: The average delivery time was approximately 12.5 days. However, some orders took considerably longer, highlighting opportunities to improve delivery operations.
+
 Product pricing: Computers were the most expensive product category, with an average price of R$1,098.34.
+
 Product demand: Everyday products, particularly household goods, were among the most frequently purchased product categories.
 
 ## Conclusion
