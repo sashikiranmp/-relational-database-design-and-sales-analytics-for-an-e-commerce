@@ -34,8 +34,6 @@ The dataset contains 99,441 anonymized orders placed between 2016 and 2018, spli
 | Product category translation | 71 |
 | **Total** | **1,550,922** |
 
-> Row counts are from the raw CSV files and should match 'SELECT COUNT(*)' after loading.
-
 ## Project Structure
 ├── data/                             
 ├── docs/
