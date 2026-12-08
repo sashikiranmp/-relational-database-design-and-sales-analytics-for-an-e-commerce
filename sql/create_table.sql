@@ -49,6 +49,7 @@ create table public.olist_order_reviews
     review_comment_message text,
     review_creation_date TIMESTAMP without time zone,
     review_answer_timestamp TIMESTAMP without time zone,
+    PRIMARY KEY (review_id, order_id),
     foreign key (order_id) references olist_orders(order_id)
 );
 
@@ -59,6 +60,7 @@ create table public.olist_order_payments
     payment_type varchar(100),
     payment_installments int,
     payment_value numeric(10,2),
+    PRIMARY KEY (order_id, payment_sequential),
     foreign key(order_id) references olist_orders(order_id)
 );
 
@@ -91,6 +93,7 @@ create table public.olist_order_items
     shipping_limit_date TIMESTAMP without time zone,
     price numeric(10,2),
     freight_value numeric(10,2),
+    PRIMARY KEY (order_id, order_item_id),
     foreign key (order_id) references olist_orders(order_id),
     foreign key (product_id) references olist_products(product_id),
     foreign key (seller_id) references Olist_seller(seller_id)
