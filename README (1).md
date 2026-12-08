@@ -138,17 +138,6 @@ Delivery performance: The average delivery time was approximately 12.5 days. How
 Product pricing: Computers were the most expensive product category, with an average price of R$1,098.34.
 Product demand: Everyday products, particularly household goods, were among the most frequently purchased product categories.
 
-
-## Indexing and Query Optimization
-
-Indexes are created on frequently joined and filtered columns (for example `order_id`, `customer_id`, `seller_id`, `product_id` and `order_purchase_timestamp`). Query performance is compared with `EXPLAIN ANALYZE` before and after indexing; results are reported in the final report.
-
-## Limitations
-
-- Some delivery dates and product categories are missing; queries exclude or flag these rows as noted.
-- Payment totals include canceled and undelivered orders unless filtered by status.
-- The data covers 2016–2018 only, and 2016 and late 2018 are partial periods.
-
 ## Conclusion
 
 The project shows how relational design and SQL turn nine separate files into a consistent, queryable database that answers business questions about customer and seller distribution, product sales, payment methods, delivery performance and customer satisfaction.
