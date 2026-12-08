@@ -142,7 +142,3 @@ Product demand: Everyday products, particularly household goods, were among the 
 ## Conclusion
 
 The project shows how relational design and SQL turn nine separate files into a consistent, queryable database that answers business questions about customer and seller distribution, product sales, payment methods, delivery performance and customer satisfaction.
-
-## References
-
-- Olist. *Brazilian E-Commerce Public Dataset by Olist*. Kaggle. https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
