@@ -42,12 +42,19 @@ The dataset contains 99,441 anonymized orders placed between 2016 and 2018, spli
 
 ├── sql/
 │   ├── 00_create_database.sql
+
 │   ├── 01_create_tables.sql
+
 │   ├── 02_load_data.sql
+
 │   ├── 03_view_tables.sql
+
 │   ├── customer_seller_analysis.sql
+
 │   ├── delivery_review_analysis.sql
+
 │   └── sales_revenue_analysis.sql
+
 └── README.md
 ```
 
