@@ -10,12 +10,11 @@ The goal is to apply CIS 556 concepts end to end: ER modeling, ER-to-relational 
 
 ## Team Members and Responsibilities
 
-| Member | Responsibilities |
-|---|---|
-| Aditi Gangrade | Coordination, project scope, ER diagram, schema (CREATE TABLE and constraints), data loading, indexing and EXPLAIN ANALYZE |
-| Sashi Kiran Manupati | Data acquisition and data dictionary, data cleaning, key matching across files, analytical SQL queries |
-| Rishi Priya Nanimoina | Exploratory data analysis, ER-to-relational mapping, functional dependencies and normalization, integrity tests, relational algebra, final report |
+| Member|
 
+| Aditi Gangrade|
+| Sashi Kiran Manupati|
+| Rishi Priya Nanimoina|
 ## Dataset
 
 **Source:** [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), licensed CC BY-NC-SA 4.0.
@@ -35,13 +34,10 @@ The dataset contains 99,441 anonymized orders placed between 2016 and 2018, spli
 | Product category translation | 71 |
 | **Total** | **1,550,922** |
 
-> Row counts are from the raw CSV files and should match `SELECT COUNT(*)` after loading.
+> Row counts are from the raw CSV files and should match 'SELECT COUNT(*)' after loading.
 
 ## Project Structure
-
-```
-.
-├── data/                              # nine Olist CSV files
+├── data/                             
 ├── docs/
 │   └── er_diagram.pdf
 ├── sql/
