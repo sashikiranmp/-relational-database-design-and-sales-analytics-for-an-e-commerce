@@ -35,9 +35,11 @@ The dataset contains 99,441 anonymized orders placed between 2016 and 2018, spli
 | **Total** | **1,550,922** |
 
 ## Project Structure
-├── data/                             
+├── data/    
+
 ├── docs/
 │   └── er_diagram.pdf
+
 ├── sql/
 │   ├── 00_create_database.sql
 │   ├── 01_create_tables.sql
