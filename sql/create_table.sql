@@ -74,8 +74,8 @@ create table public.olist_products
 (
     product_id varchar(100) primary key,
     product_category_name varchar(100),
-    product_name_lenght int,
-    product_description_lenght int,
+    product_name_length int,
+    product_description_length int,
     product_photos_qty int,
     product_weight_g int,
     product_length_cm int,
